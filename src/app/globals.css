@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  /* BRAND COLORS */
+  --color-primary: #8B5E3C;
+  --color-primary-light: #B88A62;
+
+  --color-secondary: #E9D7C3;
+  --color-soft: #F8F3EE;
+  --color-cream: #FFFCF8;
+  --color-nude: #E7D8C9;
+  --color-accent: #D6B48A;
+
+  /* TEXT */
+  --color-dark: #2E221B;
+  --color-muted: #7A685A;
+  --color-line: #E9DED3;
+
+  /* RADIUS */
+  --radius-sm: 14px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+
+  /* SHADOWS */
+  --shadow-soft: 0 10px 30px rgba(55, 35, 18, 0.05);
+  --shadow-card: 0 18px 50px rgba(55, 35, 18, 0.08);
+  --shadow-float: 0 24px 70px rgba(55, 35, 18, 0.12);
+
+  /* TYPOGRAPHY */
+  --font-sans: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-dark);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--color-secondary);
+  color: var(--color-primary);
+}
+
+section {
+  padding-block: 7rem;
+}
+
+.container-premium {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  section {
+    padding-block: 9rem;
+  }
+
+  .container-premium {
+    padding-inline: 2rem;
+  }
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+a {
+  transition: all 0.2s ease;
+}
+
+button {
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
