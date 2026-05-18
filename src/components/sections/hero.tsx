@@ -170,7 +170,7 @@ export default function Hero() {
                 className="
                   h-[620px]
                   rounded-[30px]
-                  bg-[url('/hero-beauty.jpg')]
+                  bg-[url('/hero.jpg')]
                   bg-cover
                   bg-center
                 "
